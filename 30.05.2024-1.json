@@ -1,0 +1,25 @@
+{
+    "name": "Amanda Taylor",
+    "age": 28,
+    "address": {
+        "street": "Jones Key",
+        "city": "South Chad",
+        "state": "Florida",
+        "zip": "76216"
+    },
+    "contact": {
+        "phone": "+1-933-824-6358",
+        "servicePhone": "800558965"
+    },
+    "birthday": "1997-28-07",
+    "ip": "166.83.214.77",
+    "foo": "bar",
+    "profile": {
+        "about": "Church store water natural. Option force forget.\nInterview force story measure. Family hospital decide could maybe real. Technology network pressure save open theory daughter.",
+        "bio": "Including more church source investment city name. Trial policy light hold body. Take walk yeah wall.\nTell majority law by. Last structure become simply history."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
