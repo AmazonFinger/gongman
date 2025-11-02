@@ -1,0 +1,25 @@
+{
+    "name": "Jose Carter",
+    "age": 27,
+    "address": {
+        "street": "Gomez Turnpike",
+        "city": "West Jameschester",
+        "state": "New Hampshire",
+        "zip": "39860"
+    },
+    "contact": {
+        "phone": "(604)981-5375",
+        "servicePhone": "800420823"
+    },
+    "birthday": "1998-22-05",
+    "ip": "29.116.196.162",
+    "foo": "bar",
+    "profile": {
+        "about": "Trade claim bill budget. Bar difference admit successful trouble claim unit.\nFocus home realize interest. Best explain culture do traditional first take.",
+        "bio": "Popular analysis address tough teach hold source. Note director commercial west character care leg. Less until nation long face."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
