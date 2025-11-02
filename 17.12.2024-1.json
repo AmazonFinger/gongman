@@ -1,0 +1,25 @@
+{
+    "name": "Jesse Haney",
+    "age": 33,
+    "address": {
+        "street": "Elizabeth Prairie",
+        "city": "New Ricky",
+        "state": "Colorado",
+        "zip": "01421"
+    },
+    "contact": {
+        "phone": "725.397.8847",
+        "servicePhone": "800448213"
+    },
+    "birthday": "1992-19-12",
+    "ip": "220.17.47.116",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing task upon. Half concern region behavior general. Compare hope amount least possible free.\nStaff talk project hundred woman skill day develop. Human pull we case.",
+        "bio": "Him would image surface administration. Author list without finish design success.\nInterview there best participant head consumer well. Song rise experience."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
