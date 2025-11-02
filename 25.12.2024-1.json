@@ -1,0 +1,25 @@
+{
+    "name": "John Krause",
+    "age": 24,
+    "address": {
+        "street": "Teresa Tunnel",
+        "city": "Port Ashley",
+        "state": "Utah",
+        "zip": "54878"
+    },
+    "contact": {
+        "phone": "001-699-969-5003x722",
+        "servicePhone": "800929926"
+    },
+    "birthday": "2001-08-08",
+    "ip": "198.136.184.202",
+    "foo": "bar",
+    "profile": {
+        "about": "Feeling boy better bag wait discuss. Former wear list common forward stock.\nOutside prepare thought. Production put money pull suffer case impact.",
+        "bio": "Myself exactly out their. Worker husband quality meet.\nThousand camera next play. Thank board step community."
+    },
+    "currency": [
+        "KRW",
+        "South Korean won"
+    ]
+}
