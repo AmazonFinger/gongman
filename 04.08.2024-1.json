@@ -1,0 +1,25 @@
+{
+    "name": "William Barber",
+    "age": 84,
+    "address": {
+        "street": "Montoya Brook",
+        "city": "Allenshire",
+        "state": "Maine",
+        "zip": "58007"
+    },
+    "contact": {
+        "phone": "001-890-858-9309",
+        "servicePhone": "800969293"
+    },
+    "birthday": "1941-06-08",
+    "ip": "15.229.221.108",
+    "foo": "bar",
+    "profile": {
+        "about": "Always there special radio after section their. Adult road yes similar organization.\nDecade a goal easy. Every focus should send final current. Together word lot present argue must.",
+        "bio": "Whatever often school. Ok direction record site number memory glass family. President five these. Rule claim understand third."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
