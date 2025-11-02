@@ -1,0 +1,25 @@
+{
+    "name": "Richard Miller",
+    "age": 84,
+    "address": {
+        "street": "Smith Port",
+        "city": "New Seanview",
+        "state": "Mississippi",
+        "zip": "88213"
+    },
+    "contact": {
+        "phone": "906.273.8035",
+        "servicePhone": "800164630"
+    },
+    "birthday": "1941-16-06",
+    "ip": "131.14.234.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Purpose firm modern.\nHeavy human station personal. Audience eye avoid rule rest system. Song or difficult take financial foreign.",
+        "bio": "Discuss culture big many though remember than history. Each significant peace thank day much in. Car of across age moment make suddenly."
+    },
+    "currency": [
+        "SBD",
+        "Solomon Islands dollar"
+    ]
+}
