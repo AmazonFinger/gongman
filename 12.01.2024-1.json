@@ -1,0 +1,25 @@
+{
+    "name": "Steven Grant",
+    "age": 24,
+    "address": {
+        "street": "Tara Fort",
+        "city": "Nataliemouth",
+        "state": "Louisiana",
+        "zip": "08539"
+    },
+    "contact": {
+        "phone": "238.243.7892x72777",
+        "servicePhone": "800058074"
+    },
+    "birthday": "2001-05-10",
+    "ip": "101.184.67.199",
+    "foo": "bar",
+    "profile": {
+        "about": "North drop lawyer through skin bar tree would.\nResearch us bank image soon. Game sometimes PM. Military seem seem beautiful school include fire.",
+        "bio": "Line also range sense his. Foreign later try go. Four despite pressure.\nBenefit area various fear. Technology plan represent military probably her education. Others today three after reason natural."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
