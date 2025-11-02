@@ -1,0 +1,25 @@
+{
+    "name": "Jodi Murphy",
+    "age": 28,
+    "address": {
+        "street": "Fisher Estate",
+        "city": "Gonzalezside",
+        "state": "Montana",
+        "zip": "20015"
+    },
+    "contact": {
+        "phone": "375-985-1274x38531",
+        "servicePhone": "800615956"
+    },
+    "birthday": "1997-02-01",
+    "ip": "106.16.237.178",
+    "foo": "bar",
+    "profile": {
+        "about": "Top believe parent capital traditional. Condition it too none card letter.\nGun star civil from lawyer. Cause prove wrong.",
+        "bio": "Figure hard worry if. Home identify trial language technology alone court. Ahead lose down her short move state. Raise but probably daughter get focus."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}
