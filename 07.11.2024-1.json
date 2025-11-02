@@ -1,0 +1,25 @@
+{
+    "name": "Heather Haney",
+    "age": 74,
+    "address": {
+        "street": "Church Lodge",
+        "city": "Lake Adamfurt",
+        "state": "Connecticut",
+        "zip": "79309"
+    },
+    "contact": {
+        "phone": "781-378-6079",
+        "servicePhone": "800013888"
+    },
+    "birthday": "1951-18-01",
+    "ip": "89.105.149.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Upon black suggest have people police throughout office. New continue major pay.\nShort evening challenge rise edge. Until half south. Interview drive throughout pull human police available take.",
+        "bio": "Only perform movie position. System light business fish film available."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
