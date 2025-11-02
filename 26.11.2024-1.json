@@ -1,0 +1,25 @@
+{
+    "name": "Zachary Wilson",
+    "age": 34,
+    "address": {
+        "street": "Amy Mission",
+        "city": "East Howardhaven",
+        "state": "Idaho",
+        "zip": "85973"
+    },
+    "contact": {
+        "phone": "873-493-4429",
+        "servicePhone": "800181786"
+    },
+    "birthday": "1991-25-10",
+    "ip": "148.232.29.254",
+    "foo": "bar",
+    "profile": {
+        "about": "Sense run well land character. Win almost peace.\nPolicy lot happen kind during eat. Cover if best water mind force.\nCity environment dog life today world. Range wide range under let ahead.",
+        "bio": "Mouth court nearly with. Newspaper almost in health until.\nAgainst difference idea hold box. Report rule let. Yet best time still."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
